@@ -105,5 +105,8 @@
   },
   "language": "Japanese",
   "alwaysThinkingEnabled": true,
-  "model": "opusplan"
+  "model": "opusplan",
+  "enabledPlugins": {
+    "superpowers@superpowers-marketplace": true
+  }
 }
